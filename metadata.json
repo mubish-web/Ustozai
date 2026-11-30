@@ -1,0 +1,6 @@
+{
+  "name": "O'qituvchi Yordamchisi — AI Teacher Assistant",
+  "description": "Yagona dars mavzusidan taqdimotlar, 12+ interaktiv sinf o'yinlari, testlar, dars rejalari, konspektlar va baholash rubrikalarini yaratuvchi zamonaviy o'qituvchi platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
